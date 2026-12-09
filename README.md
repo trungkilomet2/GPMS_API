@@ -74,8 +74,8 @@ GPMS_BE.sln
 **Dependency flow:**
 
 ```
-API → APPLICATION → DOMAIN
-      INFRASTRUCTURE
+API & INFRASTRUCTURE → APPLICATION → DOMAIN
+      
 ```
 
 - `GPMS.DOMAIN` has no dependency on any other layer. Entities and constants
