@@ -75,7 +75,6 @@ GPMS_BE.sln
 
 ```
 API & INFRASTRUCTURE → APPLICATION → DOMAIN
-      
 ```
 
 - `GPMS.DOMAIN` has no dependency on any other layer. Entities and constants
@@ -223,8 +222,4 @@ The multi-stage build separates the build and runtime stages to keep the image s
 - Runtime stage uses `dotnet/aspnet:8.0`
 - Layer caching is optimized by copying the `.csproj` files and running
   `dotnet restore` before copying the source code.
-
-```bash
-docker compose up --build
-```
 
