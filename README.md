@@ -75,7 +75,7 @@ GPMS_BE.sln
 
 ```
 API → APPLICATION → DOMAIN
-      INFRASTRUCTURE → APPLICATION + DOMAIN
+      INFRASTRUCTURE
 ```
 
 - `GPMS.DOMAIN` has no dependency on any other layer. Entities and constants
