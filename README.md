@@ -14,7 +14,9 @@ manufacturing management system (ERP), built with ASP.NET Core 8 and Clean Archi
 
 ## System Design
 
-![System Design](https://res.cloudinary.com/dnrshhldc/image/upload/v1796794064/gpms-system-design_tsruzs.png)
+<p align="center">
+  <img src="https://res.cloudinary.com/dnrshhldc/image/upload/v1796794064/gpms-system-design_tsruzs.png" alt="System Design" />
+</p>
 
 ## Database Schema
 
